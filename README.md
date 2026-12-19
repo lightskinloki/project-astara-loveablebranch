@@ -1,3 +1,5 @@
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
 
 # Infinite Procedural World Generator 🌍
 
